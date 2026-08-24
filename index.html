@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>تقييم تجربتك | فِضّة</title>
+
+    <link
+        rel="stylesheet"
+        href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+    <!-- ================================= -->
+    <!-- معلومات الزبون -->
+    <!-- ================================= -->
+
+    <section id="customerStep">
+
+
+        <!-- شعار المشروع -->
+
+        <div class="brand">
+
+            <img
+                src="logo.png"
+                alt="فِضّة | FIDDA Silver Jewelry">
+
+        </div>
+
+
+        <h1>
+            تقييم تجربتك معنا
+        </h1>
+
+
+        <p class="intro">
+            رأيك يساعدنا على تقديم تجربة أفضل لك 🤍
+        </p>
+
+
+        <!-- رقم الطلب -->
+
+        <div class="customer-section">
+
+            <label for="orderNumber">
+                رقم الطلب
+            </label>
+
+            <p class="field-description">
+                أدخل رقم طلبك حتى نتمكن من ربط تقييمك بعملية الشراء.
+            </p>
+
+            <input
+                type="text"
+                id="orderNumber"
+                placeholder="مثال: 1025"
+                maxlength="50">
+
+        </div>
+
+
+        <!-- اسم الزبون -->
+
+        <div class="customer-section">
+
+            <label for="customerName">
+
+                اسمك
+
+                <span class="optional">
+                    اختياري
+                </span>
+
+            </label>
+
+            <p class="field-description">
+                يمكنك تركه فارغًا.
+            </p>
+
+            <input
+                type="text"
+                id="customerName"
+                placeholder="اكتب اسمك"
+                maxlength="100">
+
+        </div>
+
+
+        <!-- متابعة -->
+
+        <button
+            type="button"
+            id="continueButton">
+
+            متابعة
+
+            <span>←</span>
+
+        </button>
+
+
+    </section>
+
+
+
+    <!-- ================================= -->
+    <!-- صفحة التقييم -->
+    <!-- ================================= -->
+
+    <section
+        id="reviewStep"
+        class="hidden">
+
+
+        <!-- شريط التقدم -->
+
+        <div class="progress-container">
+
+            <div class="progress-info">
+
+                <span id="stepTitle">
+                    التقييم
+                </span>
+
+                <span>
+
+                    <span id="currentStep">
+                        1
+                    </span>
+
+                    / 5
+
+                </span>
+
+            </div>
+
+
+            <div class="progress-bar">
+
+                <div
+                    id="progressFill"
+                    class="progress-fill">
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ================================= -->
+        <!-- السؤال الأول -->
+        <!-- ================================= -->
+
+        <div
+            class="question-card"
+            id="question1"
+            data-step="1">
+
+
+            <div class="question-header">
+
+                <span class="question-number">
+                    01
+                </span>
+
+                <span class="question-label">
+                    التقييم
+                </span>
+
+            </div>
+
+
+            <h2>
+                كيف كانت تجربتك؟
+            </h2>
+
+
+            <p>
+                اختر التقييم الذي يعبّر عن تجربتك معنا 🤍
+            </p>
+
+
+            <div class="rating">
+
+                <div class="stars">
+
+                    <button
+                        type="button"
+                        data-rating="1">
+                        ★
+                    </button>
+
+                    <button
+                        type="button"
+                        data-rating="2">
+                        ★
+                    </button>
+
+                    <button
+                        type="button"
+                        data-rating="3">
+                        ★
+                    </button>
+
+                    <button
+                        type="button"
+                        data-rating="4">
+                        ★
+                    </button>
+
+                    <button
+                        type="button"
+                        data-rating="5">
+                        ★
+                    </button>
+
+                </div>
+
+
+                <div
+                    id="ratingMessage"
+                    class="rating-message">
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- ================================= -->
+        <!-- السؤال الثاني -->
+        <!-- ================================= -->
+
+        <div
+            class="question-card"
+            id="question2"
+            data-step="2">
+
+
+            <div class="question-header">
+
+                <span class="question-number">
+                    02
+                </span>
+
+                <span class="question-label">
+                    رأيك
+                </span>
+
+            </div>
+
+
+            <h2>
+                ما رأيك بالمنتج؟
+            </h2>
+
+
+            <p>
+                أخبرنا عن تجربتك بكل صراحة 🤍
+            </p>
+
+
+            <textarea
+                id="review"
+                maxlength="500"
+                placeholder="اكتب رأيك هنا..."></textarea>
+
+
+            <div class="character-count">
+
+                <span id="characterCount">
+                    0
+                </span>
+
+                / 500
+
+            </div>
+
+
+            <button
+                type="button"
+                class="next-button"
+                data-next="3">
+
+                متابعة
+
+                <span>←</span>
+
+            </button>
+
+
+        </div>
+
+
+
+        <!-- ================================= -->
+        <!-- السؤال الثالث -->
+        <!-- ================================= -->
+
+        <div
+            class="question-card"
+            id="question3"
+            data-step="3">
+
+
+            <div class="question-header">
+
+                <span class="question-number">
+                    03
+                </span>
+
+                <span class="question-label">
+                    المفضّل لديك
+                </span>
+
+            </div>
+
+
+            <h2>
+                ما أكثر شيء أعجبك؟
+            </h2>
+
+
+            <p>
+                يمكنك اختيار أكثر من خيار أو تخطي السؤال.
+            </p>
+
+
+            <div class="like-options">
+
+
+                <button
+                    type="button"
+                    class="like-option">
+                    ✨ جودة المنتج
+                </button>
+
+
+                <button
+                    type="button"
+                    class="like-option">
+                    💎 التصميم
+                </button>
+
+
+                <button
+                    type="button"
+                    class="like-option">
+                    🎁 التغليف
+                </button>
+
+
+                <button
+                    type="button"
+                    class="like-option">
+                    🤍 التعامل
+                </button>
+
+
+                <button
+                    type="button"
+                    class="like-option">
+                    🚚 التوصيل
+                </button>
+
+
+                <button
+                    type="button"
+                    class="like-option">
+                    ⭐ السعر
+                </button>
+
+
+            </div>
+
+
+            <div class="choice-actions">
+
+                <button
+                    type="button"
+                    class="skip-button"
+                    data-next="4">
+
+                    تخطي
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="next-button"
+                    data-next="4">
+
+                    متابعة
+
+                    <span>←</span>
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- ================================= -->
+        <!-- السؤال الرابع -->
+        <!-- ================================= -->
+
+        <div
+            class="question-card"
+            id="question4"
+            data-step="4">
+
+
+            <div class="question-header">
+
+                <span class="question-number">
+                    04
+                </span>
+
+                <span class="question-label">
+                    اقتراحك
+                </span>
+
+            </div>
+
+
+            <h2>
+                هل لديك نصيحة لنا؟
+            </h2>
+
+
+            <p>
+                اقتراحاتك تساعدنا على تقديم تجربة أفضل 🤍
+            </p>
+
+
+            <textarea
+                id="advice"
+                maxlength="500"
+                placeholder="اكتب نصيحتك أو اقتراحك هنا..."></textarea>
+
+
+            <div class="character-count">
+
+                <span id="adviceCount">
+                    0
+                </span>
+
+                / 500
+
+            </div>
+
+
+            <div class="choice-actions">
+
+                <button
+                    type="button"
+                    class="skip-button"
+                    data-next="5">
+
+                    تخطي
+
+                </button>
+
+
+                <button
+                    type="button"
+                    class="next-button"
+                    data-next="5">
+
+                    متابعة
+
+                    <span>←</span>
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- ================================= -->
+        <!-- السؤال الخامس -->
+        <!-- ================================= -->
+
+        <div
+            class="question-card"
+            id="question5"
+            data-step="5">
+
+
+            <div class="question-header">
+
+                <span class="question-number">
+                    05
+                </span>
+
+                <span class="question-label">
+                    صورة المنتج
+                </span>
+
+            </div>
+
+
+            <h2>
+                شاركنا صورة 🤍
+            </h2>
+
+
+            <p>
+                صورة منتجك ستجعل تقييمك أجمل، لكنها اختيارية.
+            </p>
+
+
+            <label
+                for="productImage"
+                class="upload-box">
+
+
+                <span class="upload-icon">
+                    📷
+                </span>
+
+
+                <strong>
+                    اضغط لاختيار صورة
+                </strong>
+
+
+                <small>
+                    PNG أو JPG — بحد أقصى 5MB
+                </small>
+
+
+            </label>
+
+
+            <input
+                type="file"
+                id="productImage"
+                accept="image/png,image/jpeg">
+
+
+            <div
+                id="imagePreview"
+                class="image-preview">
+            </div>
+
+
+            <div class="choice-actions">
+
+                <button
+                    type="button"
+                    class="skip-button"
+                    id="skipPhoto">
+
+                    تخطي
+
+                </button>
+
+
+                <button
+                    type="button"
+                    id="submitReview">
+
+                    إرسال التقييم
+
+                    <span>✓</span>
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+        <div
+            id="editHint"
+            class="edit-hint">
+
+            يمكنك الضغط على سؤال سابق لتعديله.
+
+        </div>
+
+
+    </section>
+
+
+    <!-- ================================= -->
+    <!-- شاشة نجاح إرسال التقييم -->
+    <!-- ================================= -->
+
+    <div
+        id="successStep"
+        class="success-step hidden">
+
+        <div class="success-icon">
+            ✓
+        </div>
+
+        <div class="success-brand">
+            فِضّة
+        </div>
+
+        <h1>
+            شكرًا لك 🤍
+        </h1>
+
+        <p>
+            تم استلام تقييمك بنجاح.
+        </p>
+
+        <p class="success-message">
+            رأيك يعني الكثير لنا، ويساعدنا على تقديم تجربة أفضل لك.
+        </p>
+
+    </div>
+
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>

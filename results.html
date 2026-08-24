@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>نتائج التقييم | فِضّة</title>
+
+    <link
+        rel="stylesheet"
+        href="results.css">
+
+</head>
+
+
+<body>
+
+
+<div class="page">
+
+
+    <!-- ================================= -->
+    <!-- شاشة تسجيل الدخول -->
+    <!-- ================================= -->
+
+    <section
+        id="loginScreen"
+        class="login-screen">
+
+
+        <div class="login-card">
+
+
+            <div class="login-logo">
+                فِضّة
+            </div>
+
+
+            <h1>
+                لوحة نتائج التقييم
+            </h1>
+
+
+            <p class="login-description">
+                هذه الصفحة مخصصة لإدارة نتائج التقييمات.
+            </p>
+
+
+            <form id="loginForm">
+
+
+                <label for="email">
+                    البريد الإلكتروني
+                </label>
+
+
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="أدخل البريد الإلكتروني"
+                    required>
+
+
+                <label for="password">
+                    كلمة المرور
+                </label>
+
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="أدخل كلمة المرور"
+                    required>
+
+
+                <button
+                    type="submit"
+                    id="loginButton">
+
+                    تسجيل الدخول
+
+                </button>
+
+
+                <div
+                    id="loginError"
+                    class="error-message">
+                </div>
+
+
+            </form>
+
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ================================= -->
+    <!-- لوحة النتائج -->
+    <!-- ================================= -->
+
+    <section
+        id="dashboard"
+        class="dashboard hidden">
+
+
+        <div class="dashboard-header">
+
+
+            <div>
+
+                <div class="dashboard-brand">
+                    فِضّة
+                </div>
+
+                <h1>
+                    نتائج التقييم
+                </h1>
+
+                <p>
+                    نظرة شاملة على آراء الزبائن وتجاربهم.
+                </p>
+
+            </div>
+
+
+            <button
+                type="button"
+                id="logoutButton"
+                class="logout-button">
+
+                تسجيل الخروج
+
+            </button>
+
+
+        </div>
+
+
+
+        <!-- ================================= -->
+        <!-- الإحصائيات -->
+        <!-- ================================= -->
+
+        <div class="stats">
+
+
+            <div class="stat-card">
+
+                <span class="stat-label">
+                    إجمالي التقييمات
+                </span>
+
+                <strong id="totalReviews">
+                    0
+                </strong>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span class="stat-label">
+                    متوسط التقييم
+                </span>
+
+                <strong id="averageRating">
+                    0
+                </strong>
+
+                <span class="stat-stars">
+                    ★★★★★
+                </span>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <span class="stat-label">
+                    تقييمات 5 نجوم
+                </span>
+
+                <strong id="fiveStarReviews">
+                    0
+                </strong>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- ================================= -->
+        <!-- أدوات البحث والفلترة -->
+        <!-- ================================= -->
+
+        <div class="filters-panel">
+
+
+            <div class="filter-group search-group">
+
+                <label for="searchInput">
+                    البحث
+                </label>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="ابحث بالاسم أو رقم الطلب أو نص التقييم">
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label for="ratingFilter">
+                    عدد النجوم
+                </label>
+
+                <select id="ratingFilter">
+
+                    <option value="all">
+                        جميع التقييمات
+                    </option>
+
+                    <option value="5">
+                        5 نجوم
+                    </option>
+
+                    <option value="4">
+                        4 نجوم
+                    </option>
+
+                    <option value="3">
+                        3 نجوم
+                    </option>
+
+                    <option value="2">
+                        نجمتان
+                    </option>
+
+                    <option value="1">
+                        نجمة واحدة
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="filter-group">
+
+                <label for="dateFilter">
+                    تاريخ التقييم
+                </label>
+
+                <select id="dateFilter">
+
+                    <option value="all">
+                        كل التواريخ
+                    </option>
+
+                    <option value="today">
+                        اليوم
+                    </option>
+
+                    <option value="7">
+                        آخر 7 أيام
+                    </option>
+
+                    <option value="30">
+                        آخر 30 يومًا
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <div class="filter-actions">
+
+                <button
+                    type="button"
+                    id="resetFilters"
+                    class="reset-filters">
+
+                    إعادة ضبط
+
+                </button>
+
+                <button
+                    type="button"
+                    id="refreshButton"
+                    class="refresh-button">
+
+                    تحديث النتائج
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- ================================= -->
+        <!-- حالة النتائج -->
+        <!-- ================================= -->
+
+        <div class="results-toolbar">
+
+
+            <h2>
+                التقييمات
+            </h2>
+
+
+            <span
+                id="resultsCount"
+                class="results-count">
+
+                0 نتيجة
+
+            </span>
+
+
+        </div>
+
+
+        <div
+            id="loading"
+            class="loading">
+
+            جارٍ تحميل التقييمات...
+
+        </div>
+
+
+        <div
+            id="emptyState"
+            class="empty-state hidden">
+
+            لا توجد تقييمات حتى الآن.
+
+        </div>
+
+
+        <div
+            id="noResultsState"
+            class="empty-state hidden">
+
+            لا توجد نتائج مطابقة للفلاتر الحالية.
+
+        </div>
+
+
+        <div
+            id="reviewsList"
+            class="reviews-list">
+        </div>
+
+
+    </section>
+
+
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="results.js"></script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,1349 @@
+/* ========================================= */
+/* إعدادات عامة */
+/* ========================================= */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    font-family:
+        Arial,
+        Tahoma,
+        sans-serif;
+
+    color: #181818;
+
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            #4a4a4a 0%,
+            #202020 38%,
+            #080808 100%
+        );
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 24px;
+}
+
+
+/* ========================================= */
+/* البطاقة الرئيسية */
+/* ========================================= */
+
+.container {
+
+    width: 100%;
+
+    max-width: 560px;
+
+    background: #fdfdfd;
+
+    border: 1px solid #555;
+
+    border-radius: 22px;
+
+    padding: 38px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 25px 70px rgba(0,0,0,.55);
+}
+
+
+.container::before {
+
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+
+    right: 0;
+
+    left: 0;
+
+    height: 4px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #777,
+            #fff,
+            #bbb,
+            #fff,
+            #666
+        );
+}
+
+
+/* ========================================= */
+/* شعار المشروع - صورة الشعار */
+/* ========================================= */
+
+.brand {
+    width: 60%;
+    height: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 18px auto;
+
+    overflow: hidden;
+
+    border-radius: 14px;
+
+    background: #080808;
+}
+
+.brand img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center center;
+
+    display: block;
+
+    margin: 0;
+}
+
+
+/* ========================================= */
+/* العناوين */
+/* ========================================= */
+
+h1 {
+
+    text-align: center;
+
+    font-size: 27px;
+
+    line-height: 1.5;
+
+    color: #171717;
+
+    margin-bottom: 9px;
+}
+
+
+.intro {
+
+    text-align: center;
+
+    font-size: 15px;
+
+    line-height: 1.8;
+
+    color: #707070;
+
+    margin-bottom: 30px;
+}
+
+
+h2 {
+
+    font-size: 24px;
+
+    line-height: 1.5;
+
+    color: #171717;
+
+    margin-bottom: 7px;
+}
+
+
+.question-card > p {
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    color: #777;
+
+    margin-bottom: 23px;
+}
+
+
+/* ========================================= */
+/* بيانات الزبون */
+/* ========================================= */
+
+.customer-section {
+
+    margin-top: 23px;
+}
+
+
+.customer-section label {
+
+    display: block;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    color: #222;
+
+    margin-bottom: 7px;
+}
+
+
+.optional {
+
+    color: #999;
+
+    font-size: 11px;
+
+    font-weight: normal;
+
+    margin-right: 5px;
+}
+
+
+.field-description {
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    color: #888;
+
+    margin-bottom: 10px;
+}
+
+
+.customer-section input {
+
+    width: 100%;
+
+    height: 52px;
+
+    padding: 0 16px;
+
+    border: 1px solid #c7c7c7;
+
+    border-radius: 12px;
+
+    background: #f7f7f7;
+
+    color: #222;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    outline: none;
+
+    transition: .25s ease;
+}
+
+
+.customer-section input::placeholder {
+
+    color: #aaa;
+}
+
+
+.customer-section input:focus {
+
+    border-color: #777;
+
+    background: #fff;
+
+    box-shadow:
+        0 0 0 4px rgba(90,90,90,.10);
+}
+
+
+/* ========================================= */
+/* الأزرار الرئيسية */
+/* ========================================= */
+
+#continueButton,
+.next-button,
+#submitReview {
+
+    border: none;
+
+    border-radius: 12px;
+
+    min-height: 53px;
+
+    padding: 13px 20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #101010,
+            #383838
+        );
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+
+#continueButton {
+
+    width: 100%;
+
+    margin-top: 29px;
+}
+
+
+#continueButton:hover,
+.next-button:hover,
+#submitReview:hover {
+
+    background:
+        linear-gradient(
+            135deg,
+            #555,
+            #151515
+        );
+
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 8px 25px rgba(0,0,0,.2);
+}
+
+
+#continueButton span,
+.next-button span,
+#submitReview span {
+
+    margin-right: 7px;
+}
+
+
+/* ========================================= */
+/* الإخفاء */
+/* ========================================= */
+
+.hidden {
+    display: none !important;
+}
+
+
+/* ========================================= */
+/* شريط التقدم */
+/* ========================================= */
+
+.progress-container {
+
+    margin-bottom: 25px;
+}
+
+
+.progress-info {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 9px;
+
+    font-size: 13px;
+
+    color: #777;
+}
+
+
+.progress-bar {
+
+    width: 100%;
+
+    height: 6px;
+
+    background: #e1e1e1;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+
+.progress-fill {
+
+    width: 20%;
+
+    height: 100%;
+
+    border-radius: 20px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #777,
+            #fff,
+            #9e9e9e,
+            #eee
+        );
+
+    transition:
+        width .45s ease;
+}
+
+
+/* ========================================= */
+/* السؤال */
+/* ========================================= */
+
+.question-card {
+
+    display: none;
+
+    position: relative;
+
+    border-top: 1px solid #e2e2e2;
+
+    padding-top: 25px;
+
+    margin-top: 5px;
+}
+
+
+.question-card.visible {
+
+    display: block;
+
+    animation:
+        slideFromLeft .5s
+        cubic-bezier(.2,.8,.2,1)
+        both;
+}
+
+
+@keyframes slideFromLeft {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateX(-55px);
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateX(0);
+    }
+}
+
+
+/* ========================================= */
+/* رأس السؤال */
+/* ========================================= */
+
+.question-header {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 9px;
+
+    margin-bottom: 12px;
+}
+
+
+.question-number {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 31px;
+
+    height: 31px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            145deg,
+            #444,
+            #111
+        );
+
+    color: #fff;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+
+.question-label {
+
+    font-size: 12px;
+
+    color: #999;
+
+    font-weight: 700;
+}
+
+
+/* ========================================= */
+/* الأسئلة السابقة */
+/* ========================================= */
+
+.question-card.completed {
+
+    display: block;
+
+    padding: 13px 0;
+
+    margin-top: 8px;
+
+    border-top: 1px solid #e3e3e3;
+
+    cursor: pointer;
+
+    opacity: 1;
+
+    animation: none;
+}
+
+
+.question-card.completed .question-header {
+
+    margin: 0;
+}
+
+
+.question-card.completed .question-number {
+
+    width: 27px;
+
+    height: 27px;
+
+    font-size: 10px;
+}
+
+
+.question-card.completed h2 {
+
+    display: inline-block;
+
+    font-size: 16px;
+
+    margin: 0;
+
+    color: #333;
+}
+
+
+.question-card.completed > p,
+.question-card.completed .rating,
+.question-card.completed textarea,
+.question-card.completed .character-count,
+.question-card.completed .like-options,
+.question-card.completed .choice-actions,
+.question-card.completed .upload-box,
+.question-card.completed .image-preview {
+
+    display: none;
+}
+
+
+.question-card.completed::after {
+
+    content: "تعديل";
+
+    position: absolute;
+
+    left: 0;
+
+    top: 19px;
+
+    font-size: 11px;
+
+    color: #777;
+
+    border: 1px solid #d0d0d0;
+
+    border-radius: 20px;
+
+    padding: 4px 9px;
+}
+
+
+/* ========================================= */
+/* النجوم الذهبية */
+/* ========================================= */
+
+.rating {
+
+    text-align: center;
+
+    margin-top: 27px;
+}
+
+
+.stars {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    direction: ltr;
+
+    gap: 2px;
+}
+
+
+.stars button {
+
+    border: none;
+
+    background: transparent;
+
+    color: #d4d4d4;
+
+    font-size: 45px;
+
+    line-height: 1;
+
+    padding: 4px;
+
+    cursor: pointer;
+
+    transition:
+        color .2s ease,
+        transform .2s ease,
+        filter .2s ease;
+}
+
+
+.stars button:hover {
+
+    transform: scale(1.12);
+}
+
+
+.stars button.selected:nth-child(1) {
+    color: #a87310;
+}
+
+
+.stars button.selected:nth-child(2) {
+    color: #b98517;
+}
+
+
+.stars button.selected:nth-child(3) {
+    color: #c99620;
+}
+
+
+.stars button.selected:nth-child(4) {
+    color: #dda92d;
+}
+
+
+.stars button.selected:nth-child(5) {
+
+    color: #efc04b;
+
+    filter:
+        drop-shadow(
+            0 2px 4px rgba(180,130,20,.35)
+        );
+}
+
+
+/* ========================================= */
+/* عبارات التقييم */
+/* ========================================= */
+
+.rating-message {
+
+    min-height: 29px;
+
+    margin-top: 13px;
+
+    padding: 0 5px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    line-height: 1.7;
+
+    color: #777;
+}
+
+
+/* ========================================= */
+/* مربعات الكتابة */
+/* ========================================= */
+
+textarea {
+
+    width: 100%;
+
+    min-height: 155px;
+
+    resize: vertical;
+
+    padding: 15px 16px;
+
+    border: 1px solid #cfcfcf;
+
+    border-radius: 13px;
+
+    background: #f8f8f8;
+
+    color: #222;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+    outline: none;
+
+    transition: .25s ease;
+}
+
+
+textarea:focus {
+
+    border-color: #777;
+
+    background: white;
+
+    box-shadow:
+        0 0 0 4px rgba(90,90,90,.1);
+}
+
+
+textarea::placeholder {
+
+    color: #aaa;
+}
+
+
+.character-count {
+
+    text-align: left;
+
+    margin-top: 6px;
+
+    font-size: 12px;
+
+    color: #999;
+}
+
+
+/* ========================================= */
+/* خيارات ما أعجب الزبون */
+/* ========================================= */
+
+.like-options {
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10px;
+
+    margin-top: 21px;
+}
+
+
+.like-option {
+
+    min-height: 54px;
+
+    border: 1px solid #d2d2d2;
+
+    border-radius: 12px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fff,
+            #f0f0f0
+        );
+
+    color: #444;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+
+.like-option:hover {
+
+    border-color: #888;
+
+    transform: translateY(-1px);
+}
+
+
+.like-option.selected {
+
+    border-color: #444;
+
+    background:
+        linear-gradient(
+            145deg,
+            #333,
+            #111
+        );
+
+    color: white;
+
+    box-shadow:
+        0 5px 16px rgba(0,0,0,.15);
+}
+
+
+/* ========================================= */
+/* أزرار الخيارات */
+/* ========================================= */
+
+.choice-actions {
+
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 27px;
+}
+
+
+.choice-actions .next-button {
+
+    flex: 1;
+}
+
+
+.skip-button {
+
+    flex: 0 0 100px;
+
+    border: 1px solid #c9c9c9;
+
+    border-radius: 12px;
+
+    background: white;
+
+    color: #666;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 14px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: .2s ease;
+}
+
+
+.skip-button:hover {
+
+    border-color: #777;
+
+    color: #222;
+
+    background: #f2f2f2;
+}
+
+
+/* ========================================= */
+/* رفع الصورة */
+/* ========================================= */
+
+.upload-box {
+
+    width: 100%;
+
+    min-height: 175px;
+
+    border: 2px dashed #bdbdbd;
+
+    border-radius: 15px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #fafafa,
+            #eeeeee
+        );
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: .25s ease;
+}
+
+
+.upload-box:hover {
+
+    border-color: #777;
+
+    background: #fff;
+}
+
+
+.upload-icon {
+
+    font-size: 36px;
+
+    margin-bottom: 10px;
+}
+
+
+.upload-box strong {
+
+    color: #333;
+
+    font-size: 15px;
+}
+
+
+.upload-box small {
+
+    color: #999;
+
+    font-size: 12px;
+
+    margin-top: 7px;
+}
+
+
+#productImage {
+
+    display: none;
+}
+
+
+.image-preview {
+
+    margin-top: 14px;
+
+    text-align: center;
+}
+
+
+.image-preview img {
+
+    width: 100%;
+
+    max-height: 300px;
+
+    object-fit: cover;
+
+    border-radius: 13px;
+
+    border: 1px solid #ccc;
+}
+
+
+/* ========================================= */
+/* ملاحظة التعديل */
+/* ========================================= */
+
+.edit-hint {
+
+    display: none;
+
+    text-align: center;
+
+    font-size: 12px;
+
+    color: #999;
+
+    margin-top: 17px;
+}
+
+
+/* ========================================= */
+/* شعار المشروع - الهاتف */
+/* ========================================= */
+
+@media (max-width: 600px) {
+
+    .brand {
+        width: 100%;
+        height: 90px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        margin: 0 auto 15px auto;
+
+        overflow: hidden;
+
+        border-radius: 12px;
+    }
+
+    .brand img {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: center center;
+
+        display: block;
+
+        margin: 0;
+    }
+}
+
+
+/* ========================================= */
+/* الهواتف الصغيرة جدًا */
+/* ========================================= */
+
+@media (max-width: 380px) {
+
+    .brand {
+        width: 100%;
+        height: 82px;
+
+        margin: 0 auto 14px auto;
+    }
+
+    .brand img {
+        width: 100%;
+        height: 100%;
+
+        object-fit: cover;
+        object-position: center center;
+    }
+}/* ========================================= */
+/* لمسة فخامة - مربعات الأسئلة */
+/* ========================================= */
+
+.review-page {
+    background: linear-gradient(
+        145deg,
+        #ffffff 0%,
+        #fafafa 55%,
+        #f2f2f2 100%
+    );
+
+    border: 1px solid #dedede;
+    border-radius: 18px;
+
+    padding: 24px 22px;
+
+    box-shadow:
+        0 10px 30px rgba(0, 0, 0, 0.07),
+        inset 0 1px 0 rgba(255, 255, 255, 0.9);
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* خط فضي فاخر أعلى مربع السؤال */
+
+.review-page::before {
+    content: "";
+
+    position: absolute;
+
+    top: 0;
+    right: 0;
+    left: 0;
+
+    height: 3px;
+
+    background: linear-gradient(
+        90deg,
+        #777777,
+        #ffffff,
+        #cfcfcf,
+        #ffffff,
+        #777777
+    );
+}
+
+/* تأثير خفيف عند ظهور السؤال */
+
+.review-page.active-page {
+    animation: luxuryQuestion 0.45s ease;
+}
+
+@keyframes luxuryQuestion {
+
+    from {
+        opacity: 0;
+        transform: translateX(-18px);
+        box-shadow:
+            0 5px 15px rgba(0, 0, 0, 0.02);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+        box-shadow:
+            0 10px 30px rgba(0, 0, 0, 0.07);
+    }
+}/* ========================================= */
+/* النجوم الذهبية */
+/* ========================================= */
+
+.stars button {
+    color: #d8d8d8;
+
+    text-shadow:
+        0 1px 2px rgba(0, 0, 0, 0.12);
+
+    transition:
+        color 0.25s ease,
+        transform 0.2s ease,
+        filter 0.25s ease;
+}
+
+/* النجمة الأولى */
+
+.stars button:nth-child(1).selected {
+    color: #c7a64a;
+
+    filter:
+        drop-shadow(0 2px 3px rgba(170, 130, 30, 0.25));
+}
+
+/* النجمة الثانية */
+
+.stars button:nth-child(2).selected {
+    color: #d0ad4f;
+
+    filter:
+        drop-shadow(0 2px 3px rgba(170, 130, 30, 0.28));
+}
+
+/* النجمة الثالثة */
+
+.stars button:nth-child(3).selected {
+    color: #d9b654;
+
+    filter:
+        drop-shadow(0 2px 3px rgba(170, 130, 30, 0.30));
+}
+
+/* النجمة الرابعة */
+
+.stars button:nth-child(4).selected {
+    color: #e1bd5b;
+
+    filter:
+        drop-shadow(0 2px 3px rgba(170, 130, 30, 0.32));
+}
+
+/* النجمة الخامسة */
+
+.stars button:nth-child(5).selected {
+    color: #e8c45f;
+
+    filter:
+        drop-shadow(0 2px 4px rgba(170, 130, 30, 0.38));
+}
+
+/* ========================================= */
+/* معاينة النجوم عند مرور الماوس */
+/* ========================================= */
+
+.stars button.hovered {
+    color: #d4af37 !important;
+    transform: scale(1.12);
+    filter: drop-shadow(
+        0 2px 4px rgba(170, 130, 30, 0.35)
+    );
+
+}/* ========================================= */
+/* شاشة نجاح إرسال التقييم */
+/* ========================================= */
+
+.success-step {
+    text-align: center;
+
+    padding: 35px 20px 25px;
+
+    animation: successAppear 0.6s ease;
+}
+
+.success-step.hidden {
+    display: none;
+}
+
+/* دائرة النجاح */
+
+.success-icon {
+    width: 76px;
+    height: 76px;
+
+    margin: 0 auto 22px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            145deg,
+            #eeeeee,
+            #bcbcbc,
+            #f8f8f8
+        );
+
+    border: 1px solid #999;
+
+    color: #171717;
+
+    font-size: 38px;
+    font-weight: 700;
+
+    box-shadow:
+        0 8px 25px rgba(0, 0, 0, 0.16),
+        inset 0 1px 2px rgba(255, 255, 255, 0.9);
+}
+
+/* شعار فِضّة */
+
+.success-brand {
+    margin-bottom: 16px;
+
+    font-size: 29px;
+
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #777777 0%,
+            #222222 45%,
+            #888888 70%,
+            #222222 100%
+        );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+
+    color: transparent;
+}
+
+.success-step h1 {
+    margin-bottom: 8px;
+}
+
+.success-step > p {
+    text-align: center;
+}
+
+.success-message {
+    max-width: 400px;
+
+    margin: 8px auto 0;
+
+    font-size: 14px;
+
+    color: #777;
+
+    line-height: 1.9;
+}
+
+@keyframes successAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(18px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* الهاتف */
+
+@media (max-width: 600px) {
+
+    .review-page {
+        padding: 22px 17px;
+        border-radius: 16px;
+    }
+
+    .success-step {
+        padding: 30px 12px 20px;
+    }
+
+    .success-icon {
+        width: 68px;
+        height: 68px;
+        font-size: 34px;
+    }
+
+    .success-brand {
+        font-size: 26px;
+    }
+}
